@@ -1,7 +1,7 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 
-df=pd.read_csv("C:/Users/admin/OneDrive/Desktop/drug-safety-signal-detection/data/processed/top_flagged_reactions.csv")
+df=pd.read_csv("data/processed/top_flagged_reactions.csv")
 print(df)
 
 df=df.sort_values("prr")
