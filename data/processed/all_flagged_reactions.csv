@@ -1,0 +1,223 @@
+reactions,ibuprofen_count,baseline_count,prr
+"erosive oesophagitis",44,1,44.00
+"acute kidney injury",153,4,38.25
+"duodenal ulcer haemorrhage",24,1,24.00
+"intentional product use issue",24,1,24.00
+"skin infection",23,1,23.00
+"chronic kidney disease",23,1,23.00
+"oesophageal stenosis",20,1,20.00
+"product use issue",95,5,19.00
+"tubulointerstitial nephritis",33,2,16.50
+"completed suicide",136,9,15.11
+"duodenal ulcer",42,3,14.00
+"intentional product misuse",102,8,12.75
+"exposure via ingestion",38,3,12.67
+"medical device discomfort",35,3,11.67
+"necrotising colitis",23,2,11.50
+"psoriatic arthropathy",22,2,11.00
+"wound dehiscence",22,2,11.00
+"internal injury",22,2,11.00
+"injection site bruising",42,4,10.50
+"adrenal insufficiency",21,2,10.50
+"therapeutic response changed",20,2,10.00
+"faeces discoloured",30,3,10.00
+"pelvic pain",78,8,9.75
+"device issue",106,11,9.64
+"rash macular",48,5,9.60
+angioedema,189,21,9.00
+"acute hepatic failure",36,4,9.00
+"suicide attempt",116,13,8.92
+"upper gastrointestinal haemorrhage",53,6,8.83
+seizure,97,11,8.82
+"anaphylactic reaction",117,14,8.36
+"impaired work ability",25,3,8.33
+"toxicity to various agents",268,34,7.88
+gastritis,55,7,7.86
+"intentional overdose",132,17,7.76
+colitis,38,5,7.60
+"pericardial effusion",29,4,7.25
+"irritable bowel syndrome",29,4,7.25
+"expired product administered",21,3,7.00
+"injection site haemorrhage",42,6,7.00
+"toxic epidermal necrolysis",41,6,6.83
+"lip oedema",27,4,6.75
+"device malfunction",20,3,6.67
+"carpal tunnel syndrome",20,3,6.67
+coagulopathy,32,5,6.40
+"gastric ulcer",57,9,6.33
+"gastric haemorrhage",38,6,6.33
+haematemesis,56,9,6.22
+"uterine perforation",119,20,5.95
+"erectile dysfunction",35,6,5.83
+"eyelid oedema",23,4,5.75
+"cardio-respiratory arrest",40,7,5.71
+"self injurious behaviour",28,5,5.60
+"injection site pain",156,28,5.57
+conjunctivitis,33,6,5.50
+"joint stiffness",27,5,5.40
+"intestinal perforation",27,5,5.40
+"hepatic steatosis",32,6,5.33
+"genital haemorrhage",47,9,5.22
+jaundice,31,6,5.17
+"musculoskeletal stiffness",86,17,5.06
+"blood creatine phosphokinase increased",20,4,5.00
+"nephropathy toxic",20,4,5.00
+"pulmonary congestion",20,4,5.00
+agranulocytosis,20,4,5.00
+"injection site pruritus",29,6,4.83
+petechiae,24,5,4.80
+"limb discomfort",38,8,4.75
+"lip swelling",79,17,4.65
+scar,55,12,4.58
+urticaria,192,42,4.57
+injury,222,49,4.53
+"rheumatoid arthritis",71,16,4.44
+"emotional disorder",22,5,4.40
+"injection site swelling",26,6,4.33
+psoriasis,69,16,4.31
+menorrhagia,51,12,4.25
+endometriosis,21,5,4.20
+hepatotoxicity,21,5,4.20
+"oral pain",29,7,4.14
+rhabdomyolysis,37,9,4.11
+coma,49,12,4.08
+"optic neuritis",20,5,4.00
+delirium,28,7,4.00
+"gamma-glutamyltransferase increased",20,5,4.00
+"depressed level of consciousness",27,7,3.86
+"swollen tongue",57,15,3.80
+melaena,63,17,3.71
+"device difficult to use",37,10,3.70
+hyperglycaemia,37,10,3.70
+dysarthria,44,12,3.67
+"thinking abnormal",29,8,3.63
+"intervertebral disc protrusion",39,11,3.55
+"mood swings",42,12,3.50
+ulcer,21,6,3.50
+"emotional distress",128,37,3.46
+"blood alkaline phosphatase increased",24,7,3.43
+osteoarthritis,34,10,3.40
+crying,47,14,3.36
+"c-reactive protein increased",23,7,3.29
+hypersomnia,23,7,3.29
+hemiparesis,23,7,3.29
+"hot flush",85,26,3.27
+tachycardia,65,20,3.25
+hyponatraemia,55,17,3.24
+"drug hypersensitivity",378,118,3.20
+"deep vein thrombosis",137,43,3.19
+"stevens-johnson syndrome",41,13,3.15
+"substance abuse",22,7,3.14
+"eye irritation",22,7,3.14
+"injection site erythema",44,14,3.14
+"mental status changes",44,14,3.14
+"neutrophil count increased",25,8,3.13
+"drug effect incomplete",56,18,3.11
+"accidental overdose",31,10,3.10
+arthralgia,381,124,3.07
+lethargy,84,28,3.00
+anhedonia,21,7,3.00
+"impaired healing",24,8,3.00
+"injection site reaction",27,9,3.00
+"drug reaction with eosinophilia and systemic symptoms",26,9,2.89
+ascites,23,8,2.88
+"localised infection",20,7,2.86
+retching,20,7,2.86
+"blood cholesterol increased",31,11,2.82
+"skin exfoliation",45,16,2.81
+chromaturia,28,10,2.80
+asthma,70,25,2.80
+wound,25,9,2.78
+"blood potassium decreased",36,13,2.77
+hypokalaemia,47,17,2.76
+dysphagia,58,21,2.76
+"drug dependence",33,12,2.75
+irritability,55,20,2.75
+"respiratory arrest",33,12,2.75
+"renal failure",98,36,2.72
+"sleep disorder",65,24,2.71
+"metabolic acidosis",54,20,2.70
+"premature baby",24,9,2.67
+"mood altered",29,11,2.64
+"alanine aminotransferase increased",50,19,2.63
+"musculoskeletal chest pain",21,8,2.63
+pain,668,255,2.62
+"international normalised ratio increased",34,13,2.62
+"mental impairment",26,10,2.60
+discomfort,39,15,2.60
+"depressed mood",62,24,2.58
+anxiety,305,118,2.58
+"mouth ulceration",31,12,2.58
+"gastrooesophageal reflux disease",77,30,2.57
+dyspepsia,89,35,2.54
+"activities of daily living impaired",43,17,2.53
+"drug-induced liver injury",43,17,2.53
+"joint swelling",88,35,2.51
+"muscle twitching",20,8,2.50
+depression,256,103,2.49
+chills,127,51,2.49
+neuralgia,27,11,2.45
+cholelithiasis,27,11,2.45
+"mental disorder",27,11,2.45
+haematochezia,44,18,2.44
+"condition aggravated",135,56,2.41
+"pain in extremity",326,136,2.40
+"neck pain",55,23,2.39
+"back pain",243,102,2.38
+"dry mouth",93,39,2.38
+"abdominal discomfort",150,63,2.38
+tinnitus,50,21,2.38
+"disturbance in attention",50,21,2.38
+stress,71,30,2.37
+"musculoskeletal pain",75,32,2.34
+"renal impairment",49,21,2.33
+"acute myocardial infarction",28,12,2.33
+"eye pain",28,12,2.33
+bradycardia,28,12,2.33
+"psychomotor hyperactivity",21,9,2.33
+"pulmonary embolism",144,62,2.32
+aggression,44,19,2.32
+"transaminases increased",30,13,2.31
+"cardiac arrest",60,26,2.31
+"pharyngeal oedema",30,13,2.31
+leukocytosis,23,10,2.30
+"movement disorder",23,10,2.30
+"vaginal haemorrhage",41,18,2.28
+haematoma,25,11,2.27
+inflammation,36,16,2.25
+"gastric disorder",45,20,2.25
+"abdominal pain lower",38,17,2.24
+apathy,20,9,2.22
+agitation,62,28,2.21
+leukopenia,31,14,2.21
+myalgia,126,57,2.21
+fear,39,18,2.17
+amnesia,50,23,2.17
+hypersensitivity,166,77,2.16
+"urinary retention",28,13,2.15
+"blood creatinine increased",47,22,2.14
+"mobility decreased",66,31,2.13
+"renal disorder",32,15,2.13
+sepsis,76,36,2.11
+"road traffic accident",40,19,2.11
+"back disorder",21,10,2.10
+hallucination,52,25,2.08
+"withdrawal syndrome",27,13,2.08
+"drug interaction",260,126,2.06
+"blood pressure decreased",43,21,2.05
+"panic attack",39,19,2.05
+"abdominal pain upper",194,95,2.04
+"rash pruritic",47,23,2.04
+"gait disturbance",181,89,2.03
+"drug abuse",71,35,2.03
+"renal failure acute",106,53,2.00
+"hepatic enzyme increased",52,26,2.00
+"hepatic failure",28,14,2.00
+"aspartate aminotransferase increased",44,22,2.00
+"throat tightness",20,10,2.00
+"upper respiratory tract infection",44,22,2.00
+"pruritus generalised",24,12,2.00
+"product substitution issue",28,14,2.00
+"urinary incontinence",32,16,2.00
+mania,20,10,2.00
+dysstasia,22,11,2.00
